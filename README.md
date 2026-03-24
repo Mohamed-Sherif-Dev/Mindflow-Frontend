@@ -1,36 +1,83 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MindFlow 🧠
 
-## Getting Started
+> AI-Powered Mental Wellness & Focus App
 
-First, run the development server:
+A full-featured wellness app built with Next.js 15, WebGL shaders, Voice API, and AI insights. Track your mood, focus with Pomodoro timer, journal with your voice, and build healthy habits — all in one beautiful dark UI.
+
+![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
+![WebGL](https://img.shields.io/badge/WebGL-Shaders-red?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI-LLaMA_3.1-purple?style=for-the-badge)
+![Framer](https://img.shields.io/badge/Framer_Motion-Animations-ff0055?style=for-the-badge)
+
+---
+
+## ✨ Features
+
+### 🫁 Breathing Visualizer
+- Custom WebGL fragment shader breathing animation
+- 4 breathing techniques: 4-7-8, Box, Deep, Energize
+- Real-time scale animation synced with breath phases
+- Cycle counter + pause/resume
+
+### 😊 Mood Tracker
+- Log daily mood with 8 emotion types
+- 7-day mood bar chart
+- Add personal notes to each entry
+- Full mood history with timestamps
+
+### ⏱️ Focus Timer (Pomodoro)
+- SVG circular progress timer
+- Focus + Break modes with auto-switch
+- Customizable durations (5-60 min focus, 1-30 min break)
+- Session counter with Pomodoro dots
+- Saves completed sessions to history
+
+### ✍️ Voice Journal
+- Web Speech API — speak to journal
+- AI-powered insights per entry (LLaMA 3.1)
+- Manual text input fallback
+- Full journal history with timestamps
+
+### ✅ Habit Tracker
+- Drag & Drop reordering with Framer Motion Reorder
+- 7-day completion grid per habit
+- Streak tracking with fire indicator
+- Custom icons (12 options) and colors (8 options)
+- Daily progress bar
+
+### 📊 Analytics Dashboard
+- Mood trend (Area Chart — last 7 days)
+- Focus sessions (Bar Chart — last 7 days)
+- Wellness Radar Chart (Mood, Focus, Habits, Journal, Streaks)
+- Habit completion rate per habit
+- Summary stats: Avg Mood, Focus Hours, Best Streak, Journal Entries
+
+---
+
+## 🛠 Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Next.js 15 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS v3 |
+| Animations | Framer Motion |
+| WebGL | Custom GLSL Fragment Shaders |
+| Charts | Recharts |
+| State | Zustand (with persist) |
+| Voice | Web Speech API |
+| AI | LLaMA 3.1 via OpenRouter |
+| Icons | Lucide React |
+| Date Utils | date-fns |
+| Deploy | Vercel |
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repo
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/YOUR-USERNAME/mindflow.git
+cd mindflow
